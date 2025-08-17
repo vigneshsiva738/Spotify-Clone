@@ -1,0 +1,30 @@
+{
+	"name": "backend",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"dev": "nodemon src/index.js",
+		"start": "node src/index.js",
+		"seed:songs": "node src/seeds/songs.js",
+		"seed:albums": "node src/seeds/albums.js"
+	},
+	"keywords": [],
+	"type": "module",
+	"author": "",
+	"license": "ISC",
+	"dependencies": {
+		"@clerk/express": "^1.7.21",
+		"cloudinary": "^2.7.0",
+		"cors": "^2.8.5",
+		"dotenv": "^16.6.1",
+		"express": "^4.21.2",
+		"express-fileupload": "^1.5.1",
+		"mongoose": "^8.17.1",
+		"node-cron": "^3.0.3",
+		"socket.io": "^4.8.1"
+	},
+	"devDependencies": {
+		"nodemon": "^3.1.10"
+	}
+}
